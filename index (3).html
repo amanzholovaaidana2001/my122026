@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Предсказание 2026</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0f8ff;
+  padding: 40px;
+}
+.box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  max-width: 420px;
+  margin: auto;
+}
+.emoji {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <div class="emoji">🎄</div>
+  <h2>Твоё предсказание на 2026 год:</h2>
+  <p id="prediction"></p>
+</div>
+
+<script>
+const predictions = [
+  "Большой прорыв в работе или учёбе",
+  "Новая любовь или обновление старых чувств",
+  "Большая покупка, которая сделает тебя счастливее",
+  "Неожиданный подарок судьбы",
+  "Путешествие, которое всё изменит",
+  "Финансовый рост и стабильность",
+  "Встреча с важным человеком",
+  "Исполнение одного большого желания"
+];
+
+document.getElementById("prediction").innerText =
+  predictions[Math.floor(Math.random() * predictions.length)];
+</script>
+
+</body>
+</html>
